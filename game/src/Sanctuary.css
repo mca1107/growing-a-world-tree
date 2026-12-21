@@ -150,6 +150,7 @@
 .status-panel dl > .status-meter-row { flex-wrap: nowrap; align-items: center; gap: 10px; }
 .status-meter-row dt { flex: 0 0 auto; white-space: nowrap; }
 .status-meter-row dd { flex: 1; min-width: 0; }
+
 .tree-debug > .health-debug-label { margin-top: 12px; }
 
 .night-choices { display: flex; gap: 24px; justify-content: center; }
