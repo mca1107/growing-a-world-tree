@@ -1,0 +1,5 @@
+.status-meter { height: 14px; padding: 2px; background: #071510; border: 1px solid #a7976855; border-radius: 3px; }
+.status-meter-track { position: relative; height: 100%; border-radius: 2px; overflow: hidden; }
+.status-meter-segments { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; }
+.status-meter-empty > span { background: #ffffff12; }
+.status-meter-fill { transition: clip-path .25s ease; }

@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+:root { --interaction-glow: drop-shadow(0 0 5px #dfd39a80); }
+:root { font-family: 'Batang', '바탕', 'Noto Serif KR', Georgia, serif; color: #e8e1d3; background: #080c0c; font-synthesis: none; text-rendering: optimizeLegibility; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:disabled { cursor: default; }
+button:focus-visible, [role="button"]:focus-visible, input:focus-visible { outline: none; }
+button:not(:disabled):focus-visible { filter: var(--interaction-glow); }
+input.craft-quantity:focus { outline: 2px solid #e4c883; outline-offset: 6px; }
+#root { min-height: 100vh; }
